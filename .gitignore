@@ -34,3 +34,9 @@ Session.vim
 /playwright-report/
 /playwright/.cache/
 /e2e/screenshots/
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+!.env.example
